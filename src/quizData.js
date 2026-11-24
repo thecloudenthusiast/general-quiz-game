@@ -1,8 +1,8 @@
 const quizData = [
     {
-      question: "What is the capital of Massachusetts?",
-      options: ["Sicily", "Boston", "Milan", "Naples"],
-      answer: "Boston"
+      question: "What is the capital of Florida?",
+      options: ["Sicily", "Tallahassee", "Milan", "Naples"],
+      answer: "Tallahassee"
     },
     {
       question: "Which river is the longest in the world?",
