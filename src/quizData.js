@@ -1,8 +1,8 @@
 const quizData = [
     {
-      question: "What is the capital of Italy?",
-      options: ["Sicily", "Rome", "Milan", "Naples"],
-      answer: "Rome"
+      question: "What is the capital of Nigeria?",
+      options: ["Sicily", "Abuja", "Milan", "Naples"],
+      answer: "Abuja"
     },
     {
       question: "Which river is the longest in the world?",
